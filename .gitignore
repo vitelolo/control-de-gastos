@@ -1,2 +1,7 @@
+# Lo que Git no debe subir a GitHub.
+
+# Paquetes instalados con npm. Se recuperan con "npm install".
 node_modules/
+
+# Claves y datos secretos.
 .env
